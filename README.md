@@ -17,12 +17,21 @@
 ## 可用的分形
 
 - **分形树 (Fractal Tree)**
+![](./doc/tree.png)
 - **科赫雪花 (Koch Snowflake)**
+![](./doc/snowflake.png)
 - **谢尔宾斯基三角形 (Sierpinski Triangle)**
+![](./doc/triangle.png)
 - **巴恩斯利蕨 (Barnsley Fern)**
+![](./doc/fern.png)
 - **毕达哥拉斯树 (Pythagoras Tree)**
+![](./doc/tree2.png)
 - **曼德博集合 (Mandelbrot Set)**
+![](./doc/mandelbrot.png)
 - **朱利亚集合 (Julia Set)**
+![](./doc/julia.png)
+
+
 
 ## 如何运行
 
